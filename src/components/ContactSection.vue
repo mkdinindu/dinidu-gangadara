@@ -26,7 +26,7 @@
     </div>
 
     <footer class="footer">
-      <span>Built from scratch, not a template.</span>
+      <span></span>
       <span>&copy; {{ year }} M.K. Dinidu Gangadara</span>
     </footer>
   </section>

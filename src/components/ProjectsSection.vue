@@ -52,6 +52,12 @@ const projects = [
     tags: ['Python', 'CLI', 'PDF'],
     link: 'https://github.com/mkdinindu/PDF_Tools',
   },
+  {
+    title: 'PDF Search tool - vectorDB',
+    desc: 'Python GUI utility for search large content using words with similar ideas — flexible input queries, content categorization/ visualization',
+    tags: ['Python', 'GUI', 'PDF'],
+    link: 'https://github.com/mkdinindu/VectorDB_PDF_Search_tool',
+  },
 ]
 </script>
 
