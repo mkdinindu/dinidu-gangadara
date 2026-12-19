@@ -38,19 +38,19 @@ const projects = [
     title: 'Smart Motor-Bike Helmet',
     desc: 'IoT-based helmet that detects accidents using accelerometer and GPS sensors, then notifies emergency services with rider details, location, and vitals.',
     tags: ['Micro-controllers', 'Firebase', 'Python', 'Flask', 'C++', 'React', 'Docker', 'GCP'],
-    link: '#',
+    link: 'https://github.com/uvindusl/HNDSE-IOT-CW-2025',
   },
   {
     title: 'Microservice Food Ordering Platform',
     desc: 'Microservice-based food ordering platform with REST-style APIs, designed for easy horizontal scaling.',
     tags: ['Java', 'Spring Boot', 'React', 'MySQL'],
-    link: '#',
+    link: 'https://docs.google.com/document/d/1q684dVO9b8_LKiULsxkR7oKHcVEtywlpCRER_oS5JRQ/edit?usp=sharing',
   },
   {
     title: 'PDF Tools',
     desc: 'Python CLI utility for merging and compressing PDFs — flexible arguments, metadata stripping, page re-encoding.',
     tags: ['Python', 'CLI', 'PDF'],
-    link: '#',
+    link: 'https://github.com/mkdinindu/PDF_Tools',
   },
 ]
 </script>
